@@ -1,7 +1,7 @@
 import sys
 import random
 from PySide6.QtWidgets import QApplication, QGraphicsView, QGraphicsScene
-from PySide6.QtGui import QPen, QBrush
+from PySide6.QtGui import QPen, QBrush, QFont
 from PySide6.QtCore import Qt, QTimer
 
 #vakiot
@@ -75,7 +75,7 @@ class Matopeli(QGraphicsView):
         rx, ry = self.ruoka
         self.scene().addRect(rx*OSAN_KOKO, ry*OSAN_KOKO, OSAN_KOKO, OSAN_KOKO, QPen(Qt.black), QBrush(Qt.red))
 
-        self.scene().addText(f"Pisteet: {self.pisteet}")
+        self.scene().addText(f"Pisteet: {self.pisteet}", QFont("Ariar", 12))
 
     def uusi_ruoka(self):
         while True:
